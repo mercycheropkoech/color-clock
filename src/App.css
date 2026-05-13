@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #8a1a80, #df079e);
+}
+
+.clock-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.clock-card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+  color: #d361ba;
+  margin-bottom: 20px;
+}
+
+.date {
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.time {
+  font-size: 3rem;
+  color: #f30a9270;
+  margin-top: 10px;
+}
